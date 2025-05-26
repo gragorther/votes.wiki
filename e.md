@@ -1,1 +1,0 @@
-This is the project wiki, which will be used mostly for API docs.
