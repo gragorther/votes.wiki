@@ -1,0 +1,1 @@
+The Lemvotes API is available at https://lemvotes.org/api/v1/post, https://lemvotes.org/api/v1/post and so on. I will skip the `https://lemvotes.org` in the docs, instead I'll simply say `/api/v1/whatever`.
